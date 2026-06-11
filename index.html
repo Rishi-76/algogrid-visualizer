@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AlgoGrid // Data Structure Visualizer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-wrapper">
+        <header class="main-header">
+            <h1>ALGOGRID // VISUAL DATA STRUCTURE MATRIX</h1>
+            <p>An interactive, data-driven sandbox to step through array sorting transformations.</p>
+        </header>
+
+        <section class="control-panel">
+            <div class="control-group">
+                <button id="generate-btn" class="action-btn">GENERATE NEW ARRAY</button>
+            </div>
+            
+            <div class="control-group">
+                <label for="algorithm-selector">TARGET ALGORITHM:</label>
+                <select id="algorithm-selector">
+                    <option value="bubble">Bubble Sort (O(n²))</option>
+                    <option value="selection">Selection Sort (O(n²))</option>
+                </select>
+            </div>
+
+            <div class="control-group">
+                <button id="sort-btn" class="primary-btn">RUN VISUAL SORT PASS</button>
+            </div>
+        </section>
+
+        <main class="visualizer-container">
+            <div id="array-canvas" class="canvas-grid">
+                </div>
+        </main>
+        
+        <footer class="console-footer">
+            <p><strong>SYSTEM MONITOR:</strong> <span id="console-readout">Staging canvas stabilized. Select an algorithm matrix and begin sorting.</span></p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
